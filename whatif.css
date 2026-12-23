@@ -1,0 +1,272 @@
+﻿.simulation-notice {
+  display: flex;
+  gap: 14px;
+  padding: 18px 22px;
+  border-radius: 18px;
+  background: linear-gradient(110deg, #f2e5ff, #ffe9f4);
+  line-height: 1.65;
+  color: #592453;
+}
+.simulation-notice svg {
+  flex: none;
+  color: #b2196a;
+}
+.scenario-heading,
+.edit-row,
+.slider-bounds,
+.probability-line > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.scenario-heading.source {
+  margin: 24px 0 6px;
+}
+.source label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.scenario-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 22px;
+  align-items: start;
+}
+.scenario-output {
+  min-width: 0;
+}
+.scenario-heading h3 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.whatif .panel {
+  border-radius: 22px;
+}
+.whatif p {
+  font-size: 14px;
+  margin: 12px 0;
+}
+.whatif button {
+  padding: 9px 14px;
+}
+.whatif button:disabled {
+  cursor: default;
+}
+.editor .scenario-heading {
+  margin-bottom: 20px;
+}
+.editor select {
+  width: 100%;
+  margin-top: 7px;
+}
+.editor .stepper button {
+  padding: 0;
+}
+.editor input[type="range"] {
+  padding: 0;
+  width: 100%;
+  margin: 24px 0 0;
+  accent-color: #bd1b72;
+  cursor: pointer;
+}
+.slider-bounds {
+  font-size: 12px;
+  color: #624761;
+}
+.edit-row {
+  border-top: 1px solid var(--line);
+  padding: 8px 0;
+  flex-wrap: nowrap;
+}
+.edit-row button:first-child {
+  display: block;
+  background: none;
+  text-align: left;
+  border: none;
+  min-width: 0;
+  padding: 5px 0;
+  border-radius: 0;
+}
+.edit-row button:first-child:hover {
+  box-shadow: none;
+  color: var(--pink);
+}
+.edit-row span {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.edit-row button:last-child {
+  padding: 8px;
+}
+.delta {
+  color: #941351;
+  background: #fce7f3;
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.probability-line {
+  margin-top: 14px;
+  font-size: 14px;
+}
+.probability-line > div:first-child {
+  gap: 4px;
+}
+.probability-track {
+  height: 12px;
+  margin-top: 6px;
+  background: #f6eff6;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.probability-track i,
+.effect-track i {
+  display: block;
+  height: 100%;
+  background: #7134a4;
+  border-radius: 12px;
+  transition:
+    width 0.4s,
+    left 0.4s;
+}
+.probability-line + .probability-line i,
+.effect-track i + i {
+  background: #d42479;
+}
+.scenario-table {
+  margin-top: 24px;
+}
+.scenario-table > div,
+.effect-row {
+  display: grid;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+  grid-template-columns: 1.45fr 1fr 1fr;
+  font-variant-numeric: tabular-nums;
+}
+.scenario-table > div > :nth-child(2),
+.effect-row > span:nth-child(3) {
+  color: #662a9e;
+  text-align: right;
+}
+.scenario-table > div > :nth-child(3),
+.effect-row > span:nth-child(4) {
+  color: #ae145f;
+  text-align: right;
+}
+.effect-row {
+  grid-template-columns: 1.5fr 3fr 1fr 1fr 1fr;
+  text-align: right;
+  font-size: 13px;
+}
+.effect-row > :first-child {
+  text-align: left;
+}
+.effect-row > :nth-child(2) {
+  text-align: center;
+}
+.effect-labels {
+  font-weight: 800;
+}
+.effect-track {
+  position: relative;
+  display: grid;
+  gap: 4px;
+  padding: 3px 0;
+  background: linear-gradient(
+    90deg,
+    transparent calc(50% - 1px),
+    #cbb6cc 50%,
+    transparent calc(50% + 1px)
+  );
+}
+.effect-track i {
+  position: relative;
+  height: 7px;
+}
+.effect-row em {
+  display: block;
+  background: none;
+  color: #ad155e;
+  font-size: 11px;
+  font-weight: 700;
+}
+.effects button {
+  margin-top: 16px;
+}
+.pending {
+  color: #69277b;
+  background: linear-gradient(130deg, #fff, #f9eeff);
+}
+@media (max-width: 1180px) and (min-width: 1081px) {
+  nav {
+    gap: 12px;
+    font-size: 13px;
+  }
+  header .wrap {
+    width: 95%;
+  }
+}
+@media (max-width: 920px) {
+  .scenario-grid {
+    display: block;
+  }
+  .effect-row {
+    grid-template-columns: 1.5fr 2fr 1fr 1fr 1fr;
+  }
+}
+@media (max-width: 650px) {
+  .scenario-table > div {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .effect-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    font-size: 12px;
+    gap: 5px;
+  }
+  .effect-row > :first-child,
+  .effect-row > :nth-child(2) {
+    grid-column: 1/-1;
+  }
+  .effect-labels > :first-child,
+  .effect-labels > :nth-child(2) {
+    display: none;
+  }
+  .effect-row > span:nth-child(3) {
+    text-align: left;
+  }
+  .effect-row > span:nth-child(4) {
+    text-align: center;
+  }
+  .effect-row > span:first-child {
+    font-weight: 750;
+  }
+  .effect-row em {
+    display: inline;
+    margin-left: 8px;
+  }
+  .scenario-heading select {
+    font-size: 13px;
+  }
+  .simulation-notice {
+    font-size: 13px;
+    padding: 14px;
+  }
+  .whatif .panel {
+    padding: 16px;
+  }
+}
