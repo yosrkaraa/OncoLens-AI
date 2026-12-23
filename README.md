@@ -2,6 +2,13 @@
 
 Academic research prototype. Not a clinical diagnostic system. Use public WDBC examples. Do not enter identifiable patient data.
 
+
+<img width="1915" height="967" alt="image" src="https://github.com/user-attachments/assets/cd8e0ff7-56ad-4699-a3b5-380b25ca2a80" />
+<img width="1861" height="946" alt="image" src="https://github.com/user-attachments/assets/2d6f7355-d066-41e0-bbe1-5cbe62250098" />
+
+
+
+
 ## Windows quick start
 
 The current workspace includes a Vite production build and three fitted artifacts. Open PowerShell in the project directory. If the server is already running, visit [OncoLens AI](http://127.0.0.1:8000/). To start it again on this computer, run `.\Start-OncoLens.ps1`. It uses .venv if present, otherwise the local Anaconda installation plus project-local packages. Stop with Ctrl+C.
